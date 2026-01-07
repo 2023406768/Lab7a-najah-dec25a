@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "651202703040",
+    "project_id": "lab7a-najah-dec25a",
+    "storage_bucket": "lab7a-najah-dec25a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651202703040:android:1b8740606fed9cfd310725",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_najah_dec25a"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5xLb-Unxo0fplSTJoTZZYp0J3KH4Z21s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
